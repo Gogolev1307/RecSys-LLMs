@@ -33,3 +33,14 @@ All reported numbers below are **real observed classical runs**, using the user'
 - No CUDA inference run; BUY and BUY/SELL treatment scores **unknown**.
 - No valid PaperReview.ai token/link yet.
 - No GitHub push or external submission has been performed here.
+
+## Recency + Purchase Frequency
+- Development cutoff: 2021-06-01
+- Evaluation horizon: 60 days
+- Users: 458
+- Candidate count: 30
+- Frequency weight: 2
+- Latest Buy nDCG@10: 0.509845
+- Recency + Frequency nDCG@10: 0.517660
+- Relative improvement: +1.53%
+- Status: development result, not independent final-test evidence.
