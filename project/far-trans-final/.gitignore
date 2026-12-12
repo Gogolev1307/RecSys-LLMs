@@ -1,0 +1,21 @@
+# Official GSB evaluation ZIP is supplied separately by the instructor.
+/official/
+# Derived personal histories, full model prompts, run outputs and data remain local.
+/outputs/
+/data/
+/FAR-Trans/
+FAR-Trans.zip
+*.safetensors
+*.pt
+*.bin
+*.gguf
+*.key
+*.pem
+.env
+.env.*
+**/__pycache__/
+**/.pytest_cache/
+**/.venv/
+**/.DS_Store
+*token*
+*password*
